@@ -18,6 +18,7 @@ Le seguenti limitazioni note sono specifiche di Cloud Volumes ONTAP in Microsoft
 
 
 
+[[limitations-with-using-azure-vm-extensions]]
 == Limitazioni nell'utilizzo delle estensioni delle VM di Azure
 
 Cloud Volumes ONTAP non supporta le estensioni delle macchine virtuali (VM) di Azure perché influiscono sulle operazioni di gestione nella NetApp Console. Durante la distribuzione, la Console impedisce l'installazione di qualsiasi estensione sulle VM. Se le estensioni sono già installate sulle VM Cloud Volumes ONTAP esistenti, contattare il Supporto Microsoft Azure per rimuoverle. Per istruzioni, consultare l'articolo della knowledge base (KB) https://kb.netapp.com/Cloud/Cloud_Volumes_ONTAP/Can_Azure_VM_Management_Extensions_be_installed_into_Cloud_Volume_ONTAP["È possibile installare Azure VM Management Extensions in Cloud Volumes ONTAP?"^]
@@ -26,6 +27,7 @@ A partire dal 14 luglio 2025, NetApp invierà e-mail e ti informerà nella Conso
 
 
 
+[[premium-ssd-v2-disks-limitations-for-ha-configurations]]
 == Limitazioni dei dischi Premium SSD v2 per configurazioni HA
 
 I dischi gestiti Premium SSD v2 presentano le seguenti limitazioni per le distribuzioni ad alta disponibilità (HA) in Azure:
@@ -46,6 +48,7 @@ Per ulteriori informazioni, consulta https://docs.netapp.com/us-en/cloud-volumes
 
 
 
+[[limitations-with-ha-deployments-in-single-availability-zones]]
 == Limitazioni con le implementazioni HA in singole availability zone
 
 A partire da Cloud Volumes ONTAP 9.15.1, è possibile distribuire istanze di macchine virtuali (VM) in modalità HA in singole zone di disponibilità (AZ) in Azure. Per informazioni sui criteri che supportano questa funzionalità, consultare  https://docs.netapp.com/us-en/cloud-volumes-ontap-9151-relnotes/reference-new.html#deploy-ha-pairs-in-single-availability-zones-in-azure["Distribuisci coppie HA in singole zone di disponibilità in Azure"^].
@@ -54,6 +57,7 @@ Se la versione di Cloud Volumes ONTAP è precedente alla 9.15.1 o se una qualsia
 
 
 
+[[flash-cache-limitations]]
 == Limitazioni di Flash Cache
 
 Cloud Volumes ONTAP utilizza lo storage NVMe locale in alcuni tipi di VM come _Flash Cache_. Nota questa limitazione:
@@ -63,6 +67,7 @@ Cloud Volumes ONTAP utilizza lo storage NVMe locale in alcuni tipi di VM come _F
 
 
 
+[[limitations-with-ha-deployments]]
 == Limitazioni con le implementazioni HA
 
 Le coppie HA non sono supportate in alcune regioni.

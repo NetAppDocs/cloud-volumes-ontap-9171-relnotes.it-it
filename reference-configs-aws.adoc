@@ -18,6 +18,7 @@ Sono supportate diverse configurazioni di Cloud Volumes ONTAP in AWS.
 
 
 
+[[supported-number-of-nodes]]
 == Numero di nodi supportati
 
 Cloud Volumes ONTAP è disponibile in AWS come sistema a nodo singolo e come coppia HA di nodi per tolleranza agli errori e operazioni senza interruzioni.
@@ -26,12 +27,14 @@ L'aggiornamento di un sistema a nodo singolo a una coppia HA non è supportato. 
 
 
 
+[[supported-storage]]
 == Storage supportati
 
 Cloud Volumes ONTAP supporta diversi tipi di dischi EBS e storage a oggetti S3 per il data tiering. La capacità di storage massima è determinata dalla licenza che si sceglie.
 
 
 
+[[storage-support-by-license]]
 === Supporto dello storage tramite licenza
 
 Ogni licenza supporta una diversa capacità massima del sistema. La capacità massima del sistema include l'archiviazione su disco più lo storage a oggetti utilizzato per il tiering dei dati. NetApp non supporta il superamento di questo limite.
@@ -112,6 +115,7 @@ Note:
 ====
 
 
+[[supported-disk-sizes]]
 === Dimensioni del disco supportate
 
 In AWS, un aggregato può contenere fino a 6 dischi tutti della stessa dimensione. Ma se si dispone di una configurazione che supporta la funzionalità Amazon EBS Elastic Volumes, allora un aggregato può contenere fino a 8 dischi. https://docs.netapp.com/us-en/bluexp-cloud-volumes-ontap/concept-aws-elastic-volumes.html["Scopri di più sul supporto per Elastic Volumes"^]
@@ -154,13 +158,14 @@ In AWS, un aggregato può contenere fino a 6 dischi tutti della stessa dimension
 |===
 
 
+[[supported-ec2-compute]]
 == Calcolo EC2 supportato
 
 Ogni licenza Cloud Volumes ONTAP supporta diversi tipi di istanze EC2. Per comodità, la tabella seguente mostra i valori di vCPU, RAM e larghezza di banda per ciascun tipo di istanza supportato. https://aws.amazon.com/ec2/instance-types/["Dovresti fare riferimento ad AWS per i dettagli più recenti e completi sui tipi di istanza EC2"^]
 
 Cloud Volumes ONTAP può essere eseguito su una istanza EC2 riservata o on-demand. Le soluzioni che utilizzano altri tipi di istanze non sono supportate.
 
-Le larghezze di banda indicate nella tabella sottostante corrispondono ai limiti AWS documentati per ciascun tipo di istanza. Questi limiti non sono completamente in linea con quanto Cloud Volumes ONTAP può fornire. Per le prestazioni previste, fare riferimento a https://www.netapp.com/pdf.html?item=/media/9088-tr4383pdf.pdf["NetApp Technical Report 4383: Caratterizzazione delle prestazioni di Cloud Volumes ONTAP in Amazon Web Services con carichi di lavoro applicativi"^].
+Le larghezze di banda indicate nella tabella sottostante corrispondono ai limiti AWS documentati per ciascun tipo di istanza. Questi limiti non sono completamente in linea con quanto Cloud Volumes ONTAP può fornire. Per le prestazioni previste, fare riferimento a https://www.netapp.com/pdf.html?item=/media/9088-tr4383.pdf["NetApp Technical Report 4383: Caratterizzazione delle prestazioni di Cloud Volumes ONTAP in Amazon Web Services con carichi di lavoro applicativi"^].
 
 [cols="8*"]
 |===
@@ -257,6 +262,7 @@ L'elevata velocità di scrittura non è supportata con questi tipi di istanze in
 
 
 
+[[c4-m4-and-r4-instances-no-longer-supported]]
 === Le istanze c4, m4 e r4 non sono più supportate
 
 Cloud Volumes ONTAP non supporta più i tipi di istanza EC2 c4, m4 e r4 in AWS. Se il sistema è in esecuzione su un'istanza c4, m4 o r4, cambiare a un'istanza c5, m5 o r5. Non è possibile eseguire l'aggiornamento a questa release finché non si modifica il tipo di istanza.
@@ -272,6 +278,7 @@ Per maggiori informazioni, fare riferimento a:
 
 
 
+[[supported-regions]]
 == Regioni supportate
 
 Per il supporto della regione AWS, vedere https://bluexp.netapp.com/cloud-volumes-global-regions["Regioni globali di Cloud Volumes"^].

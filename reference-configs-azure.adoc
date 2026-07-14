@@ -18,6 +18,7 @@ Sono supportate diverse configurazioni di Cloud Volumes ONTAP in Azure.
 
 
 
+[[supported-configurations-by-license]]
 == Configurazioni supportate dalla licenza
 
 Cloud Volumes ONTAP è disponibile in Azure come sistema a nodo singolo e come coppia HA di nodi per la tolleranza agli errori e operazioni senza interruzioni.
@@ -30,6 +31,7 @@ Per le specifiche delle istanze supportate, fare riferimento al  https://learn.m
 
 
 
+[[single-node-systems]]
 === Sistemi a nodo singolo
 
 È possibile scegliere tra le seguenti configurazioni di licenza basate sulla capacità o sui nodi quando si distribuisce Cloud Volumes ONTAP come sistema a nodo singolo in Azure.
@@ -252,6 +254,7 @@ Allo stesso modo, se si sceglie Premium SSD Managed Disks per un ambiente che so
 ====
 
 
+[[ha-pairs]]
 === coppia HA
 
 È possibile scegliere tra le seguenti configurazioni quando si distribuisce Cloud Volumes ONTAP come coppia HA in Azure.
@@ -552,12 +555,14 @@ Note:
 ====
 
 
+[[supported-disk-sizes]]
 == Dimensioni del disco supportate
 
 In Azure, un aggregato può contenere fino a 12 dischi che sono tutti dello stesso tipo e dimensione.
 
 
 
+[[single-node-systems]]
 === Sistemi a nodo singolo
 
 I sistemi a nodo singolo utilizzano Azure Managed Disks. Le seguenti dimensioni di disco sono supportate:
@@ -600,6 +605,7 @@ I sistemi a nodo singolo utilizzano Azure Managed Disks. Le seguenti dimensioni 
 |===
 
 
+[[ha-pairs]]
 === coppia HA
 
 Le coppie HA utilizzano Azure Managed Disks. Sono supportati i seguenti tipi e dimensioni di disco.
@@ -619,6 +625,7 @@ Le coppie HA utilizzano Azure Managed Disks. Sono supportati i seguenti tipi e d
 
 
 
+[[supported-regions]]
 == Regioni supportate
 
 Per il supporto della regione Azure, vedere  https://bluexp.netapp.com/cloud-volumes-global-regions["Regioni globali di Cloud Volumes"^].

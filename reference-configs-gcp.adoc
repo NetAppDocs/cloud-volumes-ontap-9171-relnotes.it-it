@@ -18,6 +18,7 @@ Sono supportate diverse configurazioni di Cloud Volumes ONTAP in Google Cloud.
 
 
 
+[[supported-configurations-by-license]]
 == Configurazioni supportate dalla licenza
 
 Cloud Volumes ONTAP è disponibile in Google Cloud come sistema a nodo singolo e come coppia HA di nodi per la tolleranza agli errori e le operazioni senza interruzioni.
@@ -179,6 +180,7 @@ Per ulteriori informazioni sui tipi di macchine specifici, consultare la documen
 
 
 
+[[supported-disk-sizes]]
 == Dimensioni del disco supportate
 
 In Google Cloud, un aggregato può contenere fino a 6 dischi che sono tutti dello stesso tipo e dimensione. Sono supportate le seguenti dimensioni di disco:
@@ -195,6 +197,7 @@ In Google Cloud, un aggregato può contenere fino a 6 dischi che sono tutti dell
 
 
 
+[[supported-regions]]
 == Regioni supportate
 
 Per il supporto delle regioni di Google Cloud, vedere https://bluexp.netapp.com/cloud-volumes-global-regions["Regioni globali di Cloud Volumes"^].
