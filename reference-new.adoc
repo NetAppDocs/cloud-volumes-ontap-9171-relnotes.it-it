@@ -20,6 +20,26 @@ Le nuove funzionalità di Cloud Volumes ONTAP sono state introdotte anche nelle 
 
 
 
+[[9-17-1-p12-23-november-2026]]
+== 9.17.1 P12 (23 novembre 2026)
+
+La patch Cloud Volumes ONTAP 9.17.1 P12 è ora disponibile per l'upgrade su AWS, Azure e Google Cloud. La Console ti chiederà di aggiornare i tuoi sistemi esistenti a questa patch release.
+
+link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/downloads-tab/download/62632/9.17.1P12["Visualizza l'elenco dei bug risolti nella patch P12"^] (accesso al sito di supporto NetApp richiesto).
+
+
+
+[[9-17-1p11hf1-2-november-2026]]
+== 9.17.1P11HF1 (2 novembre 2026)
+
+La patch 9.17.1P11HF1 è ora disponibile per Cloud Volumes ONTAP per tutti i provider di cloud. Questa patch è compatibile con ONTAP hotfix per la versione 9.17.1.
+
+Per i tuoi sistemi Cloud Volumes ONTAP, potresti visualizzare nella Console una richiesta di aggiornamento a questo hotfix. Tuttavia, questo hotfix è supportato solo quando la versione dell'agente della Console è 4.12.0 o successiva. Se la versione dell'agente della Console è precedente alla 4.12.0, ignora la richiesta.
+
+link:https://docs.netapp.com/us-en/console-setup-admin/whats-new.html#console-agent-4-12-0["Console agent 4.12.0"^]
+
+
+
 [[9-17-1-p8-22-july-2026]]
 == 9.17.1 P8 (22 luglio 2026)
 

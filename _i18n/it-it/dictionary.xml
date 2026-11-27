@@ -898,4 +898,13 @@
   <block id="b55ddbbed17e1b675f73274aaa6f0d6a" category="paragraph">La patch Cloud Volumes ONTAP 9.17.1 P7 è ora disponibile per l'upgrade su AWS, Azure e Google Cloud. La Console ti chiederà di aggiornare i tuoi sistemi esistenti a questa versione della patch.</block>
   <block id="7fa6a95154192207488dcc8bf13f9366" category="inline-link-macro">Visualizza l'elenco dei bug risolti nella patch P7</block>
   <block id="ffa667317f0f22f339073864b82c97a1" category="paragraph"><block ref="51c26b70c653c2083caab58aa2584b1f" category="inline-link-macro-rx"></block> (accesso al sito di supporto NetApp richiesto).</block>
+  <block id="7fc082cc8c4c4690800ff696920f4f8b" category="section-title">9.17.1 P12 (23 novembre 2026)</block>
+  <block id="1f2acca7fcc7f5f0308e894995f39643" category="paragraph">La patch Cloud Volumes ONTAP 9.17.1 P12 è ora disponibile per l'upgrade su AWS, Azure e Google Cloud. La Console ti chiederà di aggiornare i tuoi sistemi esistenti a questa patch release.</block>
+  <block id="8a1258bf37cf0340b92dd9f9ca39acfa" category="inline-link-macro">Visualizza l'elenco dei bug risolti nella patch P12</block>
+  <block id="80c5f7a3f04d5b018ea10985d603259f" category="paragraph"><block ref="1268b2c814d28f6fecd12a93fbd6c88d" category="inline-link-macro-rx"></block> (accesso al sito di supporto NetApp richiesto).</block>
+  <block id="b7da2f6f2999653fafad1a69f4dd57fc" category="section-title">9.17.1P11HF1 (2 novembre 2026)</block>
+  <block id="8a98c29fdaa49f9a980db33f9a2ed016" category="paragraph">La patch 9.17.1P11HF1 è ora disponibile per Cloud Volumes ONTAP per tutti i provider di cloud. Questa patch è compatibile con ONTAP hotfix per la versione 9.17.1.</block>
+  <block id="8ad3eb5eca42a4379abc9f1c9a2f829a" category="paragraph">Per i tuoi sistemi Cloud Volumes ONTAP, potresti visualizzare nella Console una richiesta di aggiornamento a questo hotfix. Tuttavia, questo hotfix è supportato solo quando la versione dell'agente della Console è 4.12.0 o successiva. Se la versione dell'agente della Console è precedente alla 4.12.0, ignora la richiesta.</block>
+  <block id="08853958e0db62fd50058fd45b355d7a" category="inline-link-macro">Console agent 4.12.0</block>
+  <block id="8e8b20b71032c4ee10ed609d1fc74995" category="paragraph"><block ref="8e8b20b71032c4ee10ed609d1fc74995" category="inline-link-macro-rx"></block></block>
 </blocks>
